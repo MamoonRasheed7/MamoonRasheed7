@@ -1,0 +1,27 @@
+MAMOON RASHEED — PROFILE README SETUP
+
+1. Create a PUBLIC GitHub repository named exactly:
+   MamoonRasheed7
+
+2. Upload README.md to the repository root.
+
+3. Upload the .github/workflows/snake.yml file while keeping this folder structure:
+   .github/workflows/snake.yml
+
+4. In the repository, open Settings > Actions > General.
+   Under Workflow permissions, allow read and write permissions (if the workflow cannot publish the snake).
+
+5. Open the Actions tab and run "Generate Contribution Snake" once using Run workflow.
+   The workflow also runs daily and after pushes to the main branch.
+
+6. After it succeeds, the output branch will be created and the contribution snake image should appear in the README.
+
+OPTIONAL GIF / IMAGE CUSTOMIZATION
+- In README.md, search for YOUR_TOP_GIF_URL and YOUR_ABOUT_GIF_URL.
+- Remove the surrounding HTML comment markers and replace each placeholder with your direct image/GIF URL.
+- A direct image URL should end in a supported image format or return an image (for example GIF, PNG, or JPG).
+
+NOTES
+- GitHub displays the profile README when a public repository has the same name as the username.
+- The stats cards are provided by external services; they may occasionally be slow or temporarily unavailable.
+- GitHub README pages do not reliably support custom CSS/JavaScript slide-in animations. This README uses an animated typing headline and a contribution-snake GIF instead.
