@@ -1,12 +1,14 @@
 <!--
   MAMOON RASHEED — GITHUB PROFILE README
+  Keep assets/mamoon-banner.webp in the same repository as this README.
   Repository name must be exactly: MamoonRasheed7
-  Optional image placeholders are near the top and inside the About section.
 -->
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:172A45,100:164E63&height=190&section=header&text=Mamoon%20Rasheed&fontSize=42&fontColor=FFFFFF&fontAlignY=36&desc=Web%20Development%20%7C%20Python%20%7C%20AI%20Exploration&descAlignY=58&descSize=16&animation=fadeIn" alt="Mamoon Rasheed profile banner" width="100%" />
+  <img src="https://i.pinimg.com/736x/e8/b1/15/e8b115032b2a1165dfe34b5fb22c8462.jpg" alt="Mamoon Rasheed profile banner" width="75%" />
 </p>
+
+<h1 align="center">Mamoon Rasheed</h1>
 
 <p align="center">
   <a href="https://readme-typing-svg.demolab.com">
